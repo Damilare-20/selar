@@ -1,0 +1,524 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#navigationbar {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #431744;
+  justify-content: space-between;
+  padding: 0, 30px;
+  align-items: center;
+}
+
+#navigationlogo {
+  width: 14%;
+}
+#navigationlogo img {
+  width: 40%;
+  height: 90px;
+  padding: 10px;
+  margin-left: 20px;
+
+}
+
+#navigationbarlinks {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  width: 70%;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+#navigationbarlinks a {
+  text-decoration: none;
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.916);
+  padding: 20px;
+  font-family: "DM Sans";
+
+}
+#button {
+  border-radius: 10px;
+  font-family: "DM Sans";
+  border: 1px;
+  margin-right: 15px;
+  color: rgb(125, 22, 125);
+  font-weight: 700;
+  padding: 15px;
+  background-color: white;
+  
+}
+
+#section1 {
+  background-color: #431744;
+  height: 1200px;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+#section1 h4 {
+  text-align: center;
+  padding-top: 200px;
+  color: white;
+  font-family: "DM Sans";
+}
+#section1 h1 {
+  text-align: center;
+  margin-top: 25px;
+  color: white;
+  font-size: 300%;
+  font-family: "DM Sans";
+}
+#section1 p {
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+  font-size: 120%;
+  font-family: "DM Sans";
+}
+#button1 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: larger;
+  border-radius: 20px;
+  border: none;
+  margin-bottom: 60px;
+}
+
+#section1 img {
+  width: 100%;
+}
+#section1 button {
+  text-align: center;
+  border-radius: 20px;
+  font-size: large;
+  padding: 20px;
+  margin-top: 50px;
+  font-family: "DM Sans";
+  color: rgb(55, 3, 55);
+  font-weight: light;
+}
+
+.center {
+  display: block;
+  text-align: center;
+  margin-top: 500px;
+  margin-top: 35%;
+  
+}
+#section2 p {
+  text-align: center;
+  font-family: "DM Sans";
+  font-size: 120%;
+  margin-bottom: 130px;
+  margin-top: 20px;
+}
+#boldword {
+  font-weight: bold;
+}
+.fa-solid {
+  font-size: 50px;
+  margin-bottom: 50px;
+  margin-left: 93%;
+}
+#boldword1 {
+  font-weight: bolder;
+  font-size: 230%;
+}
+#section3 {
+  margin-top: 100px;
+}
+#section3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+#section3 .elements {
+  width: 33%;
+}
+.elements h3 {
+  margin-bottom: 20px;
+  font-family: "DM Sans";
+}
+.elements p {
+  margin-bottom: 30px;
+  font-family: "DM Sans";
+  font-weight: lighter;
+}
+#section4 {
+  margin-left: 30px;
+}
+#sectionimagef {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+#section4 h3 {
+  margin-top: 160px;
+  text-align: center;
+  font-size: 240%;
+  font-family: "DM Sans";
+  margin-bottom: 70px;
+}
+#section4 p {
+  margin-top: 80px;
+  font-family: "DM Sans";
+}
+#boldword3 {
+  font-weight: bold;
+}
+#section4 button {
+  border-radius: 10px;
+  font-size: large;
+  padding: 20px;
+  margin-top: 50px;
+  font-family: "DM Sans";
+  color: white;
+  background-color: rgb(40, 4, 40);
+}
+#setupimage1 {
+  display: flex;
+}
+#section5-icon i {
+  margin-left: 50%;
+  margin-top: 100px;
+}
+#section5 h1 {
+  text-align: center;
+  margin-top: 20px;
+  font-family: "DM Sans";
+  font-size: 300%;
+}
+#section5 h3 {
+  text-align: center;
+  margin-top: 30px;
+  font-family: "DM Sans";
+  font-weight: lighter;
+}
+#section5 button {
+  border-radius: 20px;
+  padding: 20px;
+  margin-left: 650px;
+  margin-top: 40px;
+  background-color: rgb(70, 26, 70);
+  font-size: large;
+  color: white;
+  font-family: "DM Sans";
+  margin-bottom: 70px;
+}
+#section6 {
+  background-color: #431744;
+  margin-bottom: 150px;
+}
+#section6 h1 {
+  text-align: center;
+  font-family: "DM Sans";
+  color: white;
+  font-size: 300%;
+  margin-top: 40px;
+  padding: 60px;
+}
+#section6 h3 {
+  text-align: center;
+  margin-top: 40px;
+  font-family: "DM Sans";
+  margin-bottom: 60px;
+  color: white;
+  font-weight: lighter;
+}
+.selaricons {
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.globeimg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+
+
+}
+#section7 {
+  background-color: aliceblue;
+}
+#section7 h1 {
+  text-align: center;
+  margin-bottom: 60px;
+  font-family: "DM Sans";
+  font-size: 40px;
+}
+#flexelem {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+#section7 .elements2 {
+  width: 30%;
+  background-color: #e0ecf8;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 2px 8px;
+  margin-bottom: 90px;
+}
+.elements2 h3 {
+  padding-bottom: 20px;
+}
+.elements2 p {
+  padding-bottom: 20px;
+}
+#section7 button {
+  border-radius: 20px;
+  padding: 20px;
+  margin-left: 650px;
+  margin-top: 40px;
+  background-color: rgb(71, 24, 71);
+  font-size: large;
+  color: white;
+  font-family: "DM Sans";
+  margin-bottom: 70px;
+}
+#section8 h1 {
+  text-align: center;
+  margin-top: 50px;
+  font-family: "DM Sans";
+  font-size: 35px;
+}
+#section8 p {
+  text-align: center;
+  margin-top: 20px;
+  font-family: "DM Sans";
+}
+.selaricon1 {
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+#section8 h4 {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: lighter;
+  font-family: "DM Sans";
+}
+#section8 h3 {
+  text-align: center;
+  margin-top: 60px;
+}
+#section8 button {
+  border-radius: 20px;
+  padding: 20px;
+  background-color: rgb(71, 24, 71);
+  font-size: large;
+  color: white;
+  font-family: "DM Sans";
+  margin-bottom: 50px;
+}
+#section9 {
+  background-color: #431744;
+  padding-bottom: 120px;
+}
+#section9 h1 {
+  text-align: center;
+  padding-top: 100px;
+  color: white;
+  font-family: "DM Sans";
+}
+#section9 h4 {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+  font-family: "DM Sans";
+  font-weight: lighter;
+}
+.section9class {
+  background-color: white;
+  border: 1px solid black;
+  margin: auto;
+  margin-top: 70px;
+  max-width: 800px;
+  padding: 120px;
+  border-radius: 10px;
+  font-family: "DM Sans";
+  position: relative;
+}
+#section9 img {
+  position: absolute;
+  margin-top: -200px;
+  margin-left: -200px;
+  width: 200px;
+}
+.section9class p {
+  justify-content: space-between;
+}
+
+#section9 h3 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+  font-weight: lighter;
+}
+#section10{
+  background-color: azure;
+  padding-top: 40px;
+  padding-bottom: 100px;
+}
+#sectionimage10 {
+  padding-left: 150px;
+  margin-top: 150px;
+  display: flex;
+  flex-direction: row;
+  font-family: "DM Sans";
+}
+#section10 p {
+  margin-top: 30px;
+  font-size: 20px;
+}
+#section10 img {
+  height: 450px;
+  margin-left: 200px;
+}
+#section10 button {
+  border-radius: 20px;
+  padding: 20px;
+  background-color: rgb(71, 24, 71);
+  font-size: large;
+  color: white;
+  font-family: "DM Sans";
+  margin-bottom: 70px;
+}
+#section11 h1{
+  text-align: center;
+  padding-top: 100px;
+  font-family: "DM Sans";
+}
+.section11img{
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+#section11 h2{
+  padding-top: 80px;
+  color: white;
+  padding-bottom: 30px;
+  font-family: "DM Sans";
+}
+#section11inborder{
+  background-color: #431744;
+  border-radius: 20px;
+  padding-left: 40px;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding-right: 40px;
+  text-align: center;
+}
+#section11inborder p{
+  margin-top: 20px;
+  color: white;
+  font-family: "DM Sans";
+  padding-bottom: 30px;
+}
+.section11button{
+  padding-top: 50px;
+}
+.section11button button{
+  padding-bottom: 50px;
+   border-radius: 10px;
+   padding: 15px;
+  background-color: rgb(241, 240, 241);
+  font-size: medium;
+  color: rgb(0, 0, 0);
+  font-family: "DM Sans";
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+
+
+
+ #myfooter{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  gap: 20px;
+margin-top: 90px;
+padding: 0 40px;
+font-family: "DM Sans";
+}
+
+#footer_column{
+  display: flex;
+  gap: 40px;
+  
+  
+}
+.footerfl {
+  margin-left: 150px;
+
+}
+
+#footer_column li{
+  margin-top: 20px;
+  list-style-type: none;
+  /* margin-bottom: 20px; */
+  
+}
+#footer_column li a{
+  text-decoration: none;
+  color: black;
+
+}
+
+.footerlogo_block{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+
+}
+.selarlogof{
+  width: 60px;
+  
+}
+.selariconsf{
+  font-size: 25px;
+
+}
+
+.footerbutton{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+}   
+#fixedbutton{
+  position: fixed;
+
+}
+#scrollicon{
+  position: fixed;
+  right: 10px;
+  bottom: 30px;
+  color: white;
+  font-size: 35px;
+  background-color: purple;
+ padding: 15px;
+  border-radius: 50%;
+}
+
